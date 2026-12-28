@@ -1,6 +1,6 @@
 # CENG 201 Lab 2 – Singly Linked List
 
-**Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
+**Name:** ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
 **Date:** 12/10/2026
 
