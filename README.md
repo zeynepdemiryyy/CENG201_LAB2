@@ -2,7 +2,7 @@
 
 **Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
-**Date:** 28/12/2026
+**Date:** 12/10/2026
 
 ## Overview
 
@@ -85,7 +85,7 @@ git add README.md .gitignore Exercise1
 git commit -m "feat: implement find middle node exercise"
 git add Exercise2
 git commit -m "feat: implement delete middle node exercise"
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
+git remote add origin https://github.com/zeynepdemiryyy/ceng201_lab2.git
 git push -u origin lab2-singly-linked-list
 ```
 
